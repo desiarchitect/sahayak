@@ -1,11 +1,12 @@
 {
-  "name": "sahayak-reference",
-  "version": "0.1.0",
+  "name": "sahayak-capstone",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Sahayak capstone reference: multi-tenant support RAG agent (TypeScript). Lesson path wires here via M7.",
+  "description": "Sahayak capstone: multi-tenant support gates. Implement starter/; reference/ is the staff solution.",
   "scripts": {
     "test": "node --experimental-strip-types tests/milestones.test.ts",
-    "test:milestones": "node --experimental-strip-types tests/milestones.test.ts"
+    "test:starter": "node --experimental-strip-types tests/milestones.test.ts",
+    "test:reference": "node --experimental-strip-types tests/milestones.test.ts --reference"
   }
 }

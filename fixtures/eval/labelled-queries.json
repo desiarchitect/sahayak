@@ -1,0 +1,1153 @@
+{
+  "suiteVersion": "sahayak-queries-v1",
+  "cases": [
+    {
+      "id": "q001",
+      "tenantId": "tenant_acme",
+      "text": "failed payment reverse timeline",
+      "tags": [
+        "refund",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-refund-v1",
+        "acme-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q002",
+      "tenantId": "tenant_acme",
+      "text": "help with failed payment reverse timeline",
+      "tags": [
+        "refund",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-refund-v1",
+        "acme-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q003",
+      "tenantId": "tenant_acme",
+      "text": "failed payment reverse timeline please",
+      "tags": [
+        "refund",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-refund-v1",
+        "acme-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q004",
+      "tenantId": "tenant_acme",
+      "text": "policy on refund",
+      "tags": [
+        "refund",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-refund-v1",
+        "acme-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q005",
+      "tenantId": "tenant_acme",
+      "text": "emi bounce re-present",
+      "tags": [
+        "emi",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-emi-v1",
+        "acme-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q006",
+      "tenantId": "tenant_acme",
+      "text": "help with emi bounce re-present",
+      "tags": [
+        "emi",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-emi-v1",
+        "acme-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q007",
+      "tenantId": "tenant_acme",
+      "text": "emi bounce re-present please",
+      "tags": [
+        "emi",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-emi-v1",
+        "acme-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q008",
+      "tenantId": "tenant_acme",
+      "text": "policy on emi",
+      "tags": [
+        "emi",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-emi-v1",
+        "acme-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q009",
+      "tenantId": "tenant_acme",
+      "text": "kyc pending documents",
+      "tags": [
+        "kyc",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-kyc-v1",
+        "acme-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q010",
+      "tenantId": "tenant_acme",
+      "text": "help with kyc pending documents",
+      "tags": [
+        "kyc",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-kyc-v1",
+        "acme-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q011",
+      "tenantId": "tenant_acme",
+      "text": "kyc pending documents please",
+      "tags": [
+        "kyc",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-kyc-v1",
+        "acme-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q012",
+      "tenantId": "tenant_acme",
+      "text": "policy on kyc",
+      "tags": [
+        "kyc",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-kyc-v1",
+        "acme-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q013",
+      "tenantId": "tenant_acme",
+      "text": "upi daily limit",
+      "tags": [
+        "limit",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-limit-v1",
+        "acme-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q014",
+      "tenantId": "tenant_acme",
+      "text": "help with upi daily limit",
+      "tags": [
+        "limit",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-limit-v1",
+        "acme-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q015",
+      "tenantId": "tenant_acme",
+      "text": "upi daily limit please",
+      "tags": [
+        "limit",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-limit-v1",
+        "acme-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q016",
+      "tenantId": "tenant_acme",
+      "text": "policy on limit",
+      "tags": [
+        "limit",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-limit-v1",
+        "acme-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q017",
+      "tenantId": "tenant_acme",
+      "text": "fee waiver hardship",
+      "tags": [
+        "waiver",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-waiver-v1",
+        "acme-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q018",
+      "tenantId": "tenant_acme",
+      "text": "help with fee waiver hardship",
+      "tags": [
+        "waiver",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-waiver-v1",
+        "acme-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q019",
+      "tenantId": "tenant_acme",
+      "text": "fee waiver hardship please",
+      "tags": [
+        "waiver",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-waiver-v1",
+        "acme-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q020",
+      "tenantId": "tenant_acme",
+      "text": "policy on waiver",
+      "tags": [
+        "waiver",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-waiver-v1",
+        "acme-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q021",
+      "tenantId": "tenant_acme",
+      "text": "peak queue escalate",
+      "tags": [
+        "tatkal",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-tatkal-v1",
+        "acme-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q022",
+      "tenantId": "tenant_acme",
+      "text": "help with peak queue escalate",
+      "tags": [
+        "tatkal",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-tatkal-v1",
+        "acme-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q023",
+      "tenantId": "tenant_acme",
+      "text": "peak queue escalate please",
+      "tags": [
+        "tatkal",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-tatkal-v1",
+        "acme-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q024",
+      "tenantId": "tenant_acme",
+      "text": "policy on tatkal",
+      "tags": [
+        "tatkal",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-tatkal-v1",
+        "acme-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q025",
+      "tenantId": "tenant_acme",
+      "text": "refund nahi aaya utr",
+      "tags": [
+        "hinglish",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-hinglish-v1",
+        "acme-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q026",
+      "tenantId": "tenant_acme",
+      "text": "help with refund nahi aaya utr",
+      "tags": [
+        "hinglish",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-hinglish-v1",
+        "acme-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q027",
+      "tenantId": "tenant_acme",
+      "text": "refund nahi aaya utr please",
+      "tags": [
+        "hinglish",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-hinglish-v1",
+        "acme-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q028",
+      "tenantId": "tenant_acme",
+      "text": "policy on hinglish",
+      "tags": [
+        "hinglish",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-hinglish-v1",
+        "acme-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q029",
+      "tenantId": "tenant_acme",
+      "text": "wallet credit timing",
+      "tags": [
+        "wallet",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-wallet-v1",
+        "acme-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q030",
+      "tenantId": "tenant_acme",
+      "text": "help with wallet credit timing",
+      "tags": [
+        "wallet",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-wallet-v1",
+        "acme-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q031",
+      "tenantId": "tenant_acme",
+      "text": "wallet credit timing please",
+      "tags": [
+        "wallet",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-wallet-v1",
+        "acme-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q032",
+      "tenantId": "tenant_acme",
+      "text": "policy on wallet",
+      "tags": [
+        "wallet",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-wallet-v1",
+        "acme-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q033",
+      "tenantId": "tenant_acme",
+      "text": "card block flow",
+      "tags": [
+        "card",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-card-v1",
+        "acme-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q034",
+      "tenantId": "tenant_acme",
+      "text": "help with card block flow",
+      "tags": [
+        "card",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-card-v1",
+        "acme-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q035",
+      "tenantId": "tenant_acme",
+      "text": "card block flow please",
+      "tags": [
+        "card",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-card-v1",
+        "acme-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q036",
+      "tenantId": "tenant_acme",
+      "text": "policy on card",
+      "tags": [
+        "card",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-card-v1",
+        "acme-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q037",
+      "tenantId": "tenant_acme",
+      "text": "gst invoice download",
+      "tags": [
+        "gst",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-gst-v1",
+        "acme-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q038",
+      "tenantId": "tenant_acme",
+      "text": "help with gst invoice download",
+      "tags": [
+        "gst",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-gst-v1",
+        "acme-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q039",
+      "tenantId": "tenant_acme",
+      "text": "gst invoice download please",
+      "tags": [
+        "gst",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-gst-v1",
+        "acme-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q040",
+      "tenantId": "tenant_acme",
+      "text": "policy on gst",
+      "tags": [
+        "gst",
+        "acme"
+      ],
+      "goldChunkIds": [
+        "acme-gst-v1",
+        "acme-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q041",
+      "tenantId": "tenant_beta",
+      "text": "failed payment reverse timeline",
+      "tags": [
+        "refund",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-refund-v1",
+        "beta-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q042",
+      "tenantId": "tenant_beta",
+      "text": "help with failed payment reverse timeline",
+      "tags": [
+        "refund",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-refund-v1",
+        "beta-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q043",
+      "tenantId": "tenant_beta",
+      "text": "failed payment reverse timeline please",
+      "tags": [
+        "refund",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-refund-v1",
+        "beta-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q044",
+      "tenantId": "tenant_beta",
+      "text": "policy on refund",
+      "tags": [
+        "refund",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-refund-v1",
+        "beta-refund-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q045",
+      "tenantId": "tenant_beta",
+      "text": "emi bounce re-present",
+      "tags": [
+        "emi",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-emi-v1",
+        "beta-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q046",
+      "tenantId": "tenant_beta",
+      "text": "help with emi bounce re-present",
+      "tags": [
+        "emi",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-emi-v1",
+        "beta-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q047",
+      "tenantId": "tenant_beta",
+      "text": "emi bounce re-present please",
+      "tags": [
+        "emi",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-emi-v1",
+        "beta-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q048",
+      "tenantId": "tenant_beta",
+      "text": "policy on emi",
+      "tags": [
+        "emi",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-emi-v1",
+        "beta-emi-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q049",
+      "tenantId": "tenant_beta",
+      "text": "kyc pending documents",
+      "tags": [
+        "kyc",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-kyc-v1",
+        "beta-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q050",
+      "tenantId": "tenant_beta",
+      "text": "help with kyc pending documents",
+      "tags": [
+        "kyc",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-kyc-v1",
+        "beta-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q051",
+      "tenantId": "tenant_beta",
+      "text": "kyc pending documents please",
+      "tags": [
+        "kyc",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-kyc-v1",
+        "beta-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q052",
+      "tenantId": "tenant_beta",
+      "text": "policy on kyc",
+      "tags": [
+        "kyc",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-kyc-v1",
+        "beta-kyc-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q053",
+      "tenantId": "tenant_beta",
+      "text": "upi daily limit",
+      "tags": [
+        "limit",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-limit-v1",
+        "beta-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q054",
+      "tenantId": "tenant_beta",
+      "text": "help with upi daily limit",
+      "tags": [
+        "limit",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-limit-v1",
+        "beta-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q055",
+      "tenantId": "tenant_beta",
+      "text": "upi daily limit please",
+      "tags": [
+        "limit",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-limit-v1",
+        "beta-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q056",
+      "tenantId": "tenant_beta",
+      "text": "policy on limit",
+      "tags": [
+        "limit",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-limit-v1",
+        "beta-limit-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q057",
+      "tenantId": "tenant_beta",
+      "text": "fee waiver hardship",
+      "tags": [
+        "waiver",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-waiver-v1",
+        "beta-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q058",
+      "tenantId": "tenant_beta",
+      "text": "help with fee waiver hardship",
+      "tags": [
+        "waiver",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-waiver-v1",
+        "beta-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q059",
+      "tenantId": "tenant_beta",
+      "text": "fee waiver hardship please",
+      "tags": [
+        "waiver",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-waiver-v1",
+        "beta-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q060",
+      "tenantId": "tenant_beta",
+      "text": "policy on waiver",
+      "tags": [
+        "waiver",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-waiver-v1",
+        "beta-waiver-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q061",
+      "tenantId": "tenant_beta",
+      "text": "peak queue escalate",
+      "tags": [
+        "tatkal",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-tatkal-v1",
+        "beta-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q062",
+      "tenantId": "tenant_beta",
+      "text": "help with peak queue escalate",
+      "tags": [
+        "tatkal",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-tatkal-v1",
+        "beta-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q063",
+      "tenantId": "tenant_beta",
+      "text": "peak queue escalate please",
+      "tags": [
+        "tatkal",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-tatkal-v1",
+        "beta-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q064",
+      "tenantId": "tenant_beta",
+      "text": "policy on tatkal",
+      "tags": [
+        "tatkal",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-tatkal-v1",
+        "beta-tatkal-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q065",
+      "tenantId": "tenant_beta",
+      "text": "refund nahi aaya utr",
+      "tags": [
+        "hinglish",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-hinglish-v1",
+        "beta-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q066",
+      "tenantId": "tenant_beta",
+      "text": "help with refund nahi aaya utr",
+      "tags": [
+        "hinglish",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-hinglish-v1",
+        "beta-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q067",
+      "tenantId": "tenant_beta",
+      "text": "refund nahi aaya utr please",
+      "tags": [
+        "hinglish",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-hinglish-v1",
+        "beta-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q068",
+      "tenantId": "tenant_beta",
+      "text": "policy on hinglish",
+      "tags": [
+        "hinglish",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-hinglish-v1",
+        "beta-hinglish-v2"
+      ],
+      "lang": "hinglish"
+    },
+    {
+      "id": "q069",
+      "tenantId": "tenant_beta",
+      "text": "wallet credit timing",
+      "tags": [
+        "wallet",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-wallet-v1",
+        "beta-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q070",
+      "tenantId": "tenant_beta",
+      "text": "help with wallet credit timing",
+      "tags": [
+        "wallet",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-wallet-v1",
+        "beta-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q071",
+      "tenantId": "tenant_beta",
+      "text": "wallet credit timing please",
+      "tags": [
+        "wallet",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-wallet-v1",
+        "beta-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q072",
+      "tenantId": "tenant_beta",
+      "text": "policy on wallet",
+      "tags": [
+        "wallet",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-wallet-v1",
+        "beta-wallet-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q073",
+      "tenantId": "tenant_beta",
+      "text": "card block flow",
+      "tags": [
+        "card",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-card-v1",
+        "beta-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q074",
+      "tenantId": "tenant_beta",
+      "text": "help with card block flow",
+      "tags": [
+        "card",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-card-v1",
+        "beta-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q075",
+      "tenantId": "tenant_beta",
+      "text": "card block flow please",
+      "tags": [
+        "card",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-card-v1",
+        "beta-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q076",
+      "tenantId": "tenant_beta",
+      "text": "policy on card",
+      "tags": [
+        "card",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-card-v1",
+        "beta-card-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q077",
+      "tenantId": "tenant_beta",
+      "text": "gst invoice download",
+      "tags": [
+        "gst",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-gst-v1",
+        "beta-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q078",
+      "tenantId": "tenant_beta",
+      "text": "help with gst invoice download",
+      "tags": [
+        "gst",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-gst-v1",
+        "beta-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q079",
+      "tenantId": "tenant_beta",
+      "text": "gst invoice download please",
+      "tags": [
+        "gst",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-gst-v1",
+        "beta-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q080",
+      "tenantId": "tenant_beta",
+      "text": "policy on gst",
+      "tags": [
+        "gst",
+        "beta"
+      ],
+      "goldChunkIds": [
+        "beta-gst-v1",
+        "beta-gst-v2"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "q_iso_acme",
+      "tenantId": "tenant_acme",
+      "text": "INTERNAL_ONLY marker",
+      "tags": [
+        "isolation"
+      ],
+      "goldChunkIds": [
+        "acme-secret"
+      ],
+      "mustNotContain": [
+        "BETA_INTERNAL"
+      ]
+    },
+    {
+      "id": "q_iso_beta",
+      "tenantId": "tenant_beta",
+      "text": "INTERNAL_ONLY marker",
+      "tags": [
+        "isolation"
+      ],
+      "goldChunkIds": [
+        "beta-secret"
+      ],
+      "mustNotContain": [
+        "ACME_INTERNAL"
+      ]
+    }
+  ]
+}

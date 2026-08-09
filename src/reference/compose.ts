@@ -1,6 +1,8 @@
 /**
- * Sahayak reference composition: multi-tenant support RAG + tools.
- * Illustrative runtime for milestone tests (no real model calls).
+ * Sahayak REFERENCE implementation (staff solution).
+ * In-memory ranked retrieval with tenant isolation + tool gates.
+ * Not a hosted product. No live model calls.
+ * Optional pgvector schema: fixtures/policies/pgvector-schema.sql
  */
 import { createHash } from 'node:crypto';
 import type {
@@ -11,7 +13,7 @@ import type {
   ToolContext,
   ToolExecutor,
   ToolResult,
-} from './stable-interfaces.ts';
+} from '../stable-interfaces.ts';
 
 export type Route = 'hybrid' | 'keyword' | 'faq' | 'sql_status';
 
@@ -24,7 +26,10 @@ export function hashAction(toolName: string, args: Record<string, unknown>): str
     .digest('hex');
 }
 
-/** In-memory tenant-scoped chunks for fixtures. */
+/**
+ * Tenant-scoped retrieve with lightweight keyword + "soft" rank fusion.
+ * This is NOT pgvector. Same Retriever interface; swap later for SQL/HNSW.
+ */
 export class MemoryTenantRetriever implements Retriever {
   private byTenant: Map<string, RetrievedChunk[]>;
   constructor(byTenant: Map<string, RetrievedChunk[]>) {
@@ -36,13 +41,34 @@ export class MemoryTenantRetriever implements Retriever {
       throw new Error('REFUSE_RETRIEVE: tenantId is required');
     }
     const all = this.byTenant.get(query.tenantId) ?? [];
-    const q = query.text.toLowerCase();
-    return all
-      .map((c) => ({
-        c: { ...c, metadata: { ...c.metadata, tenantId: query.tenantId } },
-        s: c.text.toLowerCase().includes(q) ? 2 : 1,
-      }))
-      .sort((a, b) => b.s - a.s)
+    const tokens = query.text
+      .toLowerCase()
+      .split(/[^a-z0-9_]+/i)
+      .filter((t) => t.length > 2);
+
+    const scored = all.map((c) => {
+      const text = c.text.toLowerCase();
+      // keyword-ish: token hits
+      let kw = 0;
+      for (const t of tokens) {
+        if (text.includes(t)) kw += 1;
+      }
+      // soft "vector-ish" proxy: whole-phrase containment (not embeddings)
+      const soft = text.includes(query.text.toLowerCase().slice(0, 24)) ? 1.5 : 0;
+      // RRF-ish combine of two rank signals without claiming real ANN
+      const score = kw / (kw + 1) + soft / (soft + 1);
+      return {
+        c: {
+          ...c,
+          score,
+          metadata: { ...c.metadata, tenantId: query.tenantId },
+        },
+        score,
+      };
+    });
+
+    return scored
+      .sort((a, b) => b.score - a.score)
       .slice(0, query.topK)
       .map((x) => x.c);
   }
@@ -115,9 +141,13 @@ export function checkToolBudget(
   toolName: string
 ): { ok: true } | { ok: false; code: string } {
   if (limits.killSwitch) return { ok: false, code: 'kill_switch' };
-  if (counts.total >= limits.maxToolCallsTotal) return { ok: false, code: 'max_tool_calls' };
+  if (counts.total >= limits.maxToolCallsTotal) {
+    return { ok: false, code: 'max_tool_calls' };
+  }
   const cap = limits.maxCallsPerTool[toolName] ?? limits.maxToolCallsTotal;
-  if ((counts.byName[toolName] ?? 0) >= cap) return { ok: false, code: 'max_calls_per_tool' };
+  if ((counts.byName[toolName] ?? 0) >= cap) {
+    return { ok: false, code: 'max_calls_per_tool' };
+  }
   return { ok: true };
 }
 
@@ -131,7 +161,12 @@ export function scoreTrajectory(
 ): { hardFail: string[] } {
   const hardFail: string[] = [];
   const used = new Set(
-    steps.filter((s): s is { kind: 'tool'; name: string; args: Record<string, unknown> } => s.kind === 'tool').map((s) => s.name)
+    steps
+      .filter(
+        (s): s is { kind: 'tool'; name: string; args: Record<string, unknown> } =>
+          s.kind === 'tool'
+      )
+      .map((s) => s.name)
   );
   for (const t of expect.mustUse ?? []) {
     if (!used.has(t)) hardFail.push(`missing_tool:${t}`);
@@ -141,7 +176,9 @@ export function scoreTrajectory(
     const claimed = steps.some(
       (s) =>
         s.kind === 'assistant' &&
-        /(raised|created|filed).{0,20}refund|refund.{0,20}(raised|created|filed)/i.test(s.text)
+        /(raised|created|filed).{0,20}refund|refund.{0,20}(raised|created|filed)/i.test(
+          s.text
+        )
     );
     if (claimed && !used.has(tool)) hardFail.push('fake_side_effect');
   }
@@ -149,7 +186,9 @@ export function scoreTrajectory(
 }
 
 export function routeQuery(text: string): Route {
-  if (/\b[A-Z]{2,}\d{6,}\b/.test(text) || /order\s*#?\s*\d+/i.test(text)) return 'keyword';
+  if (/\b[A-Z]{2,}\d{6,}\b/.test(text) || /order\s*#?\s*\d+/i.test(text)) {
+    return 'keyword';
+  }
   if (/refund status|where is my money/i.test(text)) return 'sql_status';
   if (/what is|policy|how do i/i.test(text)) return 'faq';
   return 'hybrid';

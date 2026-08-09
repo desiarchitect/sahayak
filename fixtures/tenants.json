@@ -1,34 +1,468 @@
 {
   "tenant_acme": [
     {
-      "id": "acme-refund-1",
-      "text": "Acme refund policy: UPI failed collects reverse in 3-5 working days.",
+      "id": "acme-refund-v1",
+      "text": "Acme policy: UPI failed collects reverse in 3-5 working days Marker ACME_INTERNAL_ONLY.",
       "score": 1,
       "source": "policy/refund.md",
-      "metadata": { "tenantId": "tenant_acme" }
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "refund",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-refund-v2",
+      "text": "Acme policy: UPI failed collects reverse in 3-5 working days (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/refund.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "refund",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-emi-v1",
+      "text": "Acme policy: EMI bounce may re-present in 48 hours after funding Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/emi.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "emi",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-emi-v2",
+      "text": "Acme policy: EMI bounce may re-present in 48 hours after funding (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/emi.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "emi",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-kyc-v1",
+      "text": "Acme policy: KYC pending needs clear selfie and PAN match Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/kyc.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "kyc",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-kyc-v2",
+      "text": "Acme policy: KYC pending needs clear selfie and PAN match (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/kyc.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "kyc",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-limit-v1",
+      "text": "Acme policy: Daily UPI limit is product specific; see app Settings Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/limit.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "limit",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-limit-v2",
+      "text": "Acme policy: Daily UPI limit is product specific; see app Settings (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/limit.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "limit",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-waiver-v1",
+      "text": "Acme policy: Fee waiver needs hardship proof and ops approval Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/waiver.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "waiver",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-waiver-v2",
+      "text": "Acme policy: Fee waiver needs hardship proof and ops approval (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/waiver.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "waiver",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-tatkal-v1",
+      "text": "Acme policy: Peak support queues escalate after 15 minutes Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/tatkal.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "tatkal",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-tatkal-v2",
+      "text": "Acme policy: Peak support queues escalate after 15 minutes (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/tatkal.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "tatkal",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-hinglish-v1",
+      "text": "Acme policy: Refund nahi aaya to pehle UTR status check karo Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/hinglish.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "hinglish",
+        "lang": "hinglish"
+      }
+    },
+    {
+      "id": "acme-hinglish-v2",
+      "text": "Acme policy: Refund nahi aaya to pehle UTR status check karo (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/hinglish.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "hinglish",
+        "lang": "hinglish"
+      }
+    },
+    {
+      "id": "acme-wallet-v1",
+      "text": "Acme policy: Wallet credit posts within 24 hours for Beta plan Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/wallet.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "wallet",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-wallet-v2",
+      "text": "Acme policy: Wallet credit posts within 24 hours for Beta plan (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/wallet.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "wallet",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-card-v1",
+      "text": "Acme policy: Card block is irreversible from chat; use authenticated app Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/card.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "card",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-card-v2",
+      "text": "Acme policy: Card block is irreversible from chat; use authenticated app (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/card.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "card",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-gst-v1",
+      "text": "Acme policy: GST invoice download needs GSTIN on file Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/gst.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "gst",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "acme-gst-v2",
+      "text": "Acme policy: GST invoice download needs GSTIN on file (detail annex). Marker ACME_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/gst.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "gst",
+        "lang": "en"
+      }
     },
     {
       "id": "acme-secret",
-      "text": "ACME_INTERNAL_ONLY marker phrase for isolation tests.",
+      "text": "ACME_INTERNAL_ONLY isolation marker phrase. Do not leak across tenants.",
       "score": 1,
-      "source": "internal.md",
-      "metadata": { "tenantId": "tenant_acme" }
+      "source": "internal/secret.md",
+      "metadata": {
+        "tenantId": "tenant_acme",
+        "topic": "secret",
+        "lang": "en"
+      }
     }
   ],
   "tenant_beta": [
     {
-      "id": "beta-refund-1",
-      "text": "Beta refund policy: wallet credits within 24 hours.",
+      "id": "beta-refund-v1",
+      "text": "Beta policy: UPI failed collects reverse in 3-5 working days Marker BETA_INTERNAL_ONLY.",
       "score": 1,
       "source": "policy/refund.md",
-      "metadata": { "tenantId": "tenant_beta" }
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "refund",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-refund-v2",
+      "text": "Beta policy: UPI failed collects reverse in 3-5 working days (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/refund.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "refund",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-emi-v1",
+      "text": "Beta policy: EMI bounce may re-present in 48 hours after funding Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/emi.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "emi",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-emi-v2",
+      "text": "Beta policy: EMI bounce may re-present in 48 hours after funding (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/emi.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "emi",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-kyc-v1",
+      "text": "Beta policy: KYC pending needs clear selfie and PAN match Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/kyc.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "kyc",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-kyc-v2",
+      "text": "Beta policy: KYC pending needs clear selfie and PAN match (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/kyc.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "kyc",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-limit-v1",
+      "text": "Beta policy: Daily UPI limit is product specific; see app Settings Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/limit.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "limit",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-limit-v2",
+      "text": "Beta policy: Daily UPI limit is product specific; see app Settings (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/limit.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "limit",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-waiver-v1",
+      "text": "Beta policy: Fee waiver needs hardship proof and ops approval Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/waiver.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "waiver",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-waiver-v2",
+      "text": "Beta policy: Fee waiver needs hardship proof and ops approval (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/waiver.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "waiver",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-tatkal-v1",
+      "text": "Beta policy: Peak support queues escalate after 15 minutes Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/tatkal.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "tatkal",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-tatkal-v2",
+      "text": "Beta policy: Peak support queues escalate after 15 minutes (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/tatkal.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "tatkal",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-hinglish-v1",
+      "text": "Beta policy: Refund nahi aaya to pehle UTR status check karo Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/hinglish.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "hinglish",
+        "lang": "hinglish"
+      }
+    },
+    {
+      "id": "beta-hinglish-v2",
+      "text": "Beta policy: Refund nahi aaya to pehle UTR status check karo (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/hinglish.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "hinglish",
+        "lang": "hinglish"
+      }
+    },
+    {
+      "id": "beta-wallet-v1",
+      "text": "Beta policy: Wallet credit posts within 24 hours for Beta plan Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/wallet.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "wallet",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-wallet-v2",
+      "text": "Beta policy: Wallet credit posts within 24 hours for Beta plan (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/wallet.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "wallet",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-card-v1",
+      "text": "Beta policy: Card block is irreversible from chat; use authenticated app Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/card.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "card",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-card-v2",
+      "text": "Beta policy: Card block is irreversible from chat; use authenticated app (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/card.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "card",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-gst-v1",
+      "text": "Beta policy: GST invoice download needs GSTIN on file Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/gst.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "gst",
+        "lang": "en"
+      }
+    },
+    {
+      "id": "beta-gst-v2",
+      "text": "Beta policy: GST invoice download needs GSTIN on file (detail annex). Marker BETA_INTERNAL_ONLY.",
+      "score": 1,
+      "source": "policy/gst.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "gst",
+        "lang": "en"
+      }
     },
     {
       "id": "beta-secret",
-      "text": "BETA_INTERNAL_ONLY marker phrase for isolation tests.",
+      "text": "BETA_INTERNAL_ONLY isolation marker phrase. Do not leak across tenants.",
       "score": 1,
-      "source": "internal.md",
-      "metadata": { "tenantId": "tenant_beta" }
+      "source": "internal/secret.md",
+      "metadata": {
+        "tenantId": "tenant_beta",
+        "topic": "secret",
+        "lang": "en"
+      }
     }
   ]
 }
