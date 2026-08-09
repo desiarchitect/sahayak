@@ -1,0 +1,34 @@
+{
+  "tenant_acme": [
+    {
+      "id": "acme-refund-1",
+      "text": "Acme refund policy: UPI failed collects reverse in 3-5 working days.",
+      "score": 1,
+      "source": "policy/refund.md",
+      "metadata": { "tenantId": "tenant_acme" }
+    },
+    {
+      "id": "acme-secret",
+      "text": "ACME_INTERNAL_ONLY marker phrase for isolation tests.",
+      "score": 1,
+      "source": "internal.md",
+      "metadata": { "tenantId": "tenant_acme" }
+    }
+  ],
+  "tenant_beta": [
+    {
+      "id": "beta-refund-1",
+      "text": "Beta refund policy: wallet credits within 24 hours.",
+      "score": 1,
+      "source": "policy/refund.md",
+      "metadata": { "tenantId": "tenant_beta" }
+    },
+    {
+      "id": "beta-secret",
+      "text": "BETA_INTERNAL_ONLY marker phrase for isolation tests.",
+      "score": 1,
+      "source": "internal.md",
+      "metadata": { "tenantId": "tenant_beta" }
+    }
+  ]
+}
