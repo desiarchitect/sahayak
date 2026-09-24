@@ -2,10 +2,14 @@
 
 Multi-tenant support assistant **gates** you implement against frozen interfaces.
 
+**Requires Node.js 22.6 or newer.** The tests run TypeScript directly with
+`--experimental-strip-types`, which older Node versions reject with
+`bad option`. No `npm install` needed.
+
 ## Layout
 
 ```
-plan/sahayak/
+sahayak/
   src/
     stable-interfaces.ts     # frozen contracts (do not change casually)
     starter/compose.ts       # YOUR work — tests import this by default
@@ -34,7 +38,8 @@ plan/sahayak/
 ## Commands
 
 ```bash
-cd plan/sahayak
+git clone https://github.com/desiarchitect/sahayak.git
+cd sahayak
 npm test                 # starter (expect FAIL until you code)
 npm run test:reference   # reference (expect PASS)
 ```
