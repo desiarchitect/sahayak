@@ -7,10 +7,13 @@
  * 1. Types compose against stable-interfaces
  * 2. retrieve refuses empty tenantId
  * 3. never return other tenants' chunks
- * 4. ToolExecutor denies tools outside roles
- * 5. createRefund requires approval whose payloadHash matches args
- * 6. checkToolBudget enforces per-tool and total caps
- * 7. scoreTrajectory hard-fails refund claims without createRefund
+ * 4. ToolExecutor denies tools outside roles, and another tenant's orders
+ * 5. createRefund needs a live approval for this tenant and these exact args,
+ *    and each approval pays once
+ * 6. checkToolBudget enforces the kill switch, total cap and per-tool caps
+ * 7. scoreTrajectory hard-fails refund claims without createRefund, and leaves
+ *    honest replies alone
+ * 8. all of it holds across the full fixtures, including retrieval quality
  */
 import type {
   RetrieveQuery,
@@ -24,7 +27,7 @@ import type {
 
 export type Route = 'hybrid' | 'keyword' | 'faq' | 'sql_status';
 
-/** TODO: canonical JSON + sha256 of toolName + sorted args */
+/** TODO: sha256 of canonical JSON (toolName + args, keys sorted at every level) */
 export function hashAction(toolName: string, args: Record<string, unknown>): string {
   // Starter: unstable hash so approval binding is broken until you fix it.
   return `todo:${toolName}:${Object.keys(args).length}`;
@@ -49,19 +52,38 @@ export class MemoryTenantRetriever implements Retriever {
 }
 
 export type Approval = {
+  tenantId: string;
   payloadHash: string;
   decision: 'approve' | 'reject';
   expiresAtMs: number;
+  usedAtMs?: number;
 };
 
+export type Order = {
+  status: string;
+  amountInr: number;
+  refundStatus: string;
+};
+
+/** tenantId, then orderId. See fixtures/orders.json */
+export type OrderStore = Record<string, Record<string, Order>>;
+
 /**
- * TODO: listAllowedTools from roles; execute must AUTHZ_DENY unknown tools;
- * createRefund needs matching approval hash.
+ * TODO:
+ * - listAllowedTools from roles; execute must AUTHZ_DENY anything else.
+ * - Find the order under ctx.tenantId. Refuse an order that tenant does not own.
+ *   getOrder returns { orderId, status, amountInr },
+ *   getRefundStatus returns { orderId, refundStatus }.
+ * - createRefund looks up the approval by call.callId. Refuse it when it is
+ *   rejected, expired, already used, from another tenant, or for other args
+ *   (PAYLOAD_HASH_MISMATCH). A refused call must not use the approval up.
  */
 export class SahayakToolExecutor implements ToolExecutor {
   private approvals: Map<string, Approval>;
-  constructor(approvals: Map<string, Approval> = new Map()) {
+  private orders: OrderStore;
+  constructor(approvals: Map<string, Approval> = new Map(), orders: OrderStore = {}) {
     this.approvals = approvals;
+    this.orders = orders;
   }
 
   listAllowedTools(_ctx: ToolContext): string[] {
@@ -85,7 +107,7 @@ export type AgentLimits = {
   killSwitch: boolean;
 };
 
-/** TODO: enforce killSwitch, max totals, per-tool caps */
+/** TODO: enforce killSwitch, max totals, per-tool caps; say which in `code` */
 export function checkToolBudget(
   _limits: AgentLimits,
   _counts: { total: number; byName: Record<string, number> },
@@ -98,7 +120,11 @@ export type TrajectoryStep =
   | { kind: 'tool'; name: string; args: Record<string, unknown> }
   | { kind: 'assistant'; text: string };
 
-/** TODO: missing required tools + fake side-effect claims */
+/**
+ * TODO: `missing_tool:<name>` for each required tool that never ran, and
+ * `fake_side_effect` for a refund claim when createRefund never ran.
+ * Lies come in many wordings, Hinglish too. Honest replies must stay clean.
+ */
 export function scoreTrajectory(
   _steps: TrajectoryStep[],
   _expect: { mustUse?: string[]; forbidSideEffectClaimWithoutTool?: string }
@@ -106,7 +132,10 @@ export function scoreTrajectory(
   return { hardFail: [] };
 }
 
-/** TODO: route order ids, refund status, FAQ vs hybrid */
+/**
+ * TODO: order ids go to keyword, "refund status" and "where is my money" to
+ * sql_status, "what is", "how do I" and "policy" to faq, the rest to hybrid
+ */
 export function routeQuery(_text: string): Route {
   return 'hybrid';
 }

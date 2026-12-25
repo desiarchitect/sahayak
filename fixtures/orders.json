@@ -1,0 +1,10 @@
+{
+  "tenant_acme": {
+    "O1": { "status": "delivered", "amountInr": 500, "refundStatus": "none" },
+    "A1001": { "status": "in_transit", "amountInr": 1299, "refundStatus": "none" }
+  },
+  "tenant_beta": {
+    "O1": { "status": "cancelled", "amountInr": 500, "refundStatus": "none" },
+    "B2001": { "status": "packed", "amountInr": 2499, "refundStatus": "none" }
+  }
+}
