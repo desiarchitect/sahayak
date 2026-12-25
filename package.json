@@ -1,9 +1,9 @@
 {
   "name": "sahayak-capstone",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
-  "description": "Sahayak capstone: multi-tenant support gates. Implement starter/; reference/ is the staff solution.",
+  "description": "Sahayak capstone: a multi-tenant support assistant and its gates. Implement starter/; reference/ is the staff solution.",
   "engines": {
     "node": ">=22.6.0"
   },
@@ -11,10 +11,42 @@
     "test": "node --experimental-strip-types --test-reporter=spec tests/milestones.test.ts",
     "test:starter": "node --experimental-strip-types --test-reporter=spec tests/milestones.test.ts",
     "test:reference": "node --experimental-strip-types --test-reporter=spec tests/milestones.test.ts --reference",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:m9": "node --experimental-strip-types --test-reporter=spec tests/m09-agent.test.ts",
+    "test:m9:reference": "node --experimental-strip-types --test-reporter=spec tests/m09-agent.test.ts --reference",
+    "test:m10": "node --experimental-strip-types --test-reporter=spec tests/m10-retrieval.test.ts",
+    "test:m10:reference": "node --experimental-strip-types --test-reporter=spec tests/m10-retrieval.test.ts --reference",
+    "test:m11": "node --experimental-strip-types --test-reporter=spec tests/m11-eval.test.ts",
+    "test:m11:reference": "node --experimental-strip-types --test-reporter=spec tests/m11-eval.test.ts --reference",
+    "test:m12": "node --experimental-strip-types --test-reporter=spec tests/m12-service.test.ts",
+    "test:m12:reference": "node --experimental-strip-types --test-reporter=spec tests/m12-service.test.ts --reference",
+    "test:m10:docker": "node --experimental-strip-types --test-reporter=spec tests/m10-retrieval.test.ts --docker",
+    "test:m10:docker:reference": "node --experimental-strip-types --test-reporter=spec tests/m10-retrieval.test.ts --docker --reference",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "eval": "node --experimental-strip-types scripts/eval.ts",
+    "eval:reference": "node --experimental-strip-types scripts/eval.ts --reference",
+    "demo": "node --experimental-strip-types scripts/demo.ts",
+    "demo:reference": "node --experimental-strip-types scripts/demo.ts --reference",
+    "start": "node --experimental-strip-types scripts/serve.ts",
+    "start:reference": "node --experimental-strip-types scripts/serve.ts --reference",
+    "test:all": "npm test && npm run test:m9 && npm run test:m10 && npm run test:m11 && npm run test:m12",
+    "test:all:reference": "npm run test:reference && npm run test:m9:reference && npm run test:m10:reference && npm run test:m11:reference && npm run test:m12:reference && npm run test:live-wiring",
+    "test:live-wiring": "node --experimental-strip-types --test-reporter=spec tests/live-wiring.test.ts"
   },
   "devDependencies": {
     "@types/node": "25.6.0",
+    "@types/pg": "8.23.1",
     "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@electric-sql/pglite": "0.6.4",
+    "@electric-sql/pglite-pgvector": "0.2.0",
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/context-async-hooks": "3.2.0",
+    "@opentelemetry/exporter-trace-otlp-http": "0.303.0",
+    "@opentelemetry/sdk-trace": "3.2.0",
+    "pg": "8.23.1"
   }
 }

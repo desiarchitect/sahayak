@@ -1,0 +1,12 @@
+{
+  "asOf": "2026-12-25",
+  "note": "List prices, input and output only, no cache discount. demo-fake costs nothing to run. It borrows the claude-haiku-5-5 rate so the cost maths has something to work on. Check the provider's price page and the exchange rate before you quote a number.",
+  "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+  "inrPerUsd": 90,
+  "usdPerMillionTokens": {
+    "demo-fake": { "input": 0.1, "output": 0.5 },
+    "claude-haiku-5-5": { "input": 0.1, "output": 0.5 },
+    "claude-sonnet-5-6": { "input": 2, "output": 10 },
+    "claude-opus-5-6": { "input": 4, "output": 20 }
+  }
+}

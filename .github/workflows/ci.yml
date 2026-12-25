@@ -1,0 +1,49 @@
+# Checks the reference by default. When your own code is green, add a repository
+# variable named SAHAYAK_IMPL with the value `starter` (Settings, Secrets and
+# variables, Actions, Variables), and this checks your code instead.
+name: Sahayak
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SAHAYAK_IMPL: ${{ vars.SAHAYAK_IMPL || 'reference' }}
+  # The container below listens on the default port, not the one in docker-compose.yml.
+  SAHAYAK_OWNER_DATABASE_URL: postgres://postgres:local_owner_only@127.0.0.1:5432/sahayak
+  SAHAYAK_DATABASE_URL: postgres://sahayak_app:local_app_only@127.0.0.1:5432/sahayak
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: pgvector/pgvector:1.0.0-pg18
+        env:
+          POSTGRES_DB: sahayak
+          POSTGRES_PASSWORD: local_owner_only
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres -d sahayak"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run test:m9
+      - run: npm run test:m10:docker
+      - run: npm run test:m11
+      - run: npm run test:m12
+      # Exit 1 is a regression, exit 2 means the runs could not be compared.
+      - name: Evaluation gate
+        run: npm run eval -- --docker

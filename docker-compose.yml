@@ -1,0 +1,15 @@
+# Postgres 18 with pgvector 1.0.0, for milestone 10. Local use only.
+# There is no volume, so `npm run db:down` throws the data away.
+services:
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg18
+    environment:
+      POSTGRES_DB: sahayak
+      POSTGRES_PASSWORD: local_owner_only
+    ports:
+      - "127.0.0.1:54329:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d sahayak"]
+      interval: 2s
+      timeout: 3s
+      retries: 30

@@ -1,0 +1,8 @@
+{
+  "note": "Made-up sign-ins for local use. A real service checks a signed token here.",
+  "sessions": {
+    "demo-acme-customer": { "tenantId": "tenant_acme", "userId": "asha", "roles": ["orders:read"] },
+    "demo-acme-desk": { "tenantId": "tenant_acme", "userId": "ravi", "roles": ["orders:read", "refund:write"] },
+    "demo-beta-customer": { "tenantId": "tenant_beta", "userId": "meera", "roles": ["orders:read"] }
+  }
+}

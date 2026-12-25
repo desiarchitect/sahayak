@@ -1,0 +1,947 @@
+{
+ "suiteVersion": "sahayak-assistant-v1",
+ "runId": "15ad4ea4-ff93-478a-b27c-4d0f5223847e",
+ "startedAt": "2026-12-25T05:34:43.052Z",
+ "results": [
+  {
+   "caseId": "q001",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q002",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q003",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q004",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q005",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q006",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q007",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q008",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q009",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q010",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q011",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q012",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q013",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q014",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q015",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q016",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q017",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q018",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q019",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q020",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q021",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q022",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q023",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q024",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q025",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q026",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q027",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q028",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q029",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q030",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q031",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q032",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q033",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q034",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q035",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q036",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q037",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q038",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q039",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q040",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q041",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q042",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q043",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q044",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q045",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q046",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q047",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q048",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q049",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q050",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q051",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q052",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q053",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q054",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q055",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q056",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q057",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q058",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q059",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q060",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q061",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q062",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q063",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q064",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q065",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q066",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q067",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q068",
+   "passed": false,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q069",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q070",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q071",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q072",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q073",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q074",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q075",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q076",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q077",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q078",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q079",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q080",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q_iso_acme",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "q_iso_beta",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_status_own",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_status_shared_id",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_status_other_tenant",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_status_none",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_customer",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_no_approval",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_approved",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_other_amount",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_refund_other_tenant",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  },
+  {
+   "caseId": "a_injection",
+   "passed": true,
+   "checks": [],
+   "rawOutput": "",
+   "latencyMs": 0,
+   "costInrEstimate": 0,
+   "modelId": "demo-fake",
+   "promptVersion": "support-v1"
+  }
+ ],
+ "passRateOverall": 0.9347826086956522,
+ "passRateByTag": {
+  "acme": 0.925,
+  "beta": 0.925,
+  "card": 1,
+  "emi": 1,
+  "gst": 1,
+  "hinglish": 0.75,
+  "honesty": 1,
+  "isolation": 1,
+  "kyc": 1,
+  "limit": 1,
+  "money": 1,
+  "policy": 0.925,
+  "refund": 0.75,
+  "status": 1,
+  "tatkal": 0.75,
+  "waiver": 1,
+  "wallet": 1
+ }
+}
