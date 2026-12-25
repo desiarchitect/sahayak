@@ -10,7 +10,9 @@ import type { Embedder } from '../kit/embed.ts';
 const HYBRID_SQL = `
 WITH keyword AS (
   SELECT chunk_id,
-         row_number() OVER (ORDER BY ts_rank(search_ts, q) DESC, chunk_id) AS place
+         row_number() OVER (ORDER BY
+           to_tsvector('simple', regexp_replace(split_part(source_uri, '/', -1), '[.][^.]+$', '')) @@ q DESC,
+           ts_rank(search_ts, q) DESC, chunk_id) AS place
   FROM sahayak_chunk, to_tsquery('simple', $2) AS q
   WHERE tenant_id = $1 AND search_ts @@ q
   ORDER BY place LIMIT 20

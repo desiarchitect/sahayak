@@ -154,12 +154,12 @@ Run on 25 December 2026 with Node 22.24, the fake model and prompt `support-v1`.
 
 | Run | Cases passed | Gate |
 |---|---|---|
-| Retrieval in memory | 86 of 92 | Pass |
-| Retrieval in Postgres | 90 of 92 | Pass |
+| Retrieval in memory | 92 of 92 | Pass |
+| Retrieval in Postgres | 92 of 92 | Pass |
 | In memory, damaged prompt | 11 of 92 | Stop |
 
-- **Retrieval alone:** the right chunk is in the top 3 for 76 of 80 queries in memory, and
-  80 of 80 in Postgres. The Postgres version also searches the file names.
+- **Retrieval alone:** the right chunk is in the top 3 for 80 of 80 queries in both runs. Both retrievers
+  use words in the policy file name as well as the document text.
 - **Cost:** about Rs 0.009 per conversation. That is an estimate. Tokens are counted as
   four characters each and priced as `claude-haiku-5-5` in `fixtures/prices.json`.
 - **Speed:** p95 is a few milliseconds, because no real model is called. Do not quote it.

@@ -2,7 +2,7 @@
  * Sahayak REFERENCE implementation (staff solution).
  * In-memory ranked retrieval with tenant isolation + tool gates.
  * Not a hosted product. No live model calls.
- * Optional pgvector schema: fixtures/policies/pgvector-schema.sql
+ * Postgres schema: db/schema.sql
  */
 import { createHash } from 'node:crypto';
 import type {
@@ -58,11 +58,16 @@ export class MemoryTenantRetriever implements Retriever {
       .filter((t) => t.length > 2);
 
     const scored = all.map((c) => {
+      // A policy title can live only in its file name, e.g. a returns document
+      // whose body describes reversal times without repeating the word "refund".
+      const title = c.source.split('/').pop()?.replace(/\.\w+$/, '').toLowerCase() ?? '';
+      const titleWords = new Set(title.split(/[^a-z0-9]+/));
       const text = c.text.toLowerCase();
       // keyword-ish: token hits
       let kw = 0;
       for (const t of tokens) {
         if (text.includes(t)) kw += 1;
+        if (titleWords.has(t)) kw += 2;
       }
       // soft "vector-ish" proxy: whole-phrase containment (not embeddings)
       const soft = text.includes(query.text.toLowerCase().slice(0, 24)) ? 1.5 : 0;
